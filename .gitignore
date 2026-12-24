@@ -1,0 +1,14 @@
+node_modules
+dist
+.DS_Store
+.claude
+*.zip
+# pages générées par scripts/pages.mjs
+/index.html
+/404.html
+/menu
+/brunch
+/contact
+/en
+/public/robots.txt
+/public/sitemap.xml
